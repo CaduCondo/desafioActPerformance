@@ -5,6 +5,21 @@
 
 Este repositório contém a solução do desafio técnico de performance, simulando a compra de passagens aéreas no site [BlazeDemo](https://www.blazedemo.com). O objetivo é validar a escalabilidade e o tempo de resposta do sistema sob carga.
 
+<!-- vitrine -->
+> 🔗 **[Ver o dashboard do JMeter](https://caducondo.github.io/desafioActPerformance/)**: 73.462 requisições, 0% de erro, p90 de 284 ms e APDEX de 0,996.
+
+<p align="center"><img src="docs/img/relatorio.jpg" width="720" alt="Dashboard do JMeter com 100% de sucesso e APDEX 0,996"></p>
+
+```mermaid
+flowchart LR
+  A[Push no GitHub] --> B[GitHub Actions]
+  B --> C[JMeter sem interface<br>Home → Reserva → Compra]
+  C --> D[BlazeDemo]
+  C --> E[Dashboard HTML]
+  E --> F[GitHub Pages]
+```
+<!-- /vitrine -->
+
 ---
 
 ## 🎯 Critérios de Aceitação (SLA)
